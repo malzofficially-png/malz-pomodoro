@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Focus timer · MALZ OFFICIAL</title>
+<meta name="description" content="Alternate focus sessions with breaks and track your daily totals.">
+<meta name="theme-color" content="#0b1121">
+<link rel="canonical" href="https://malzofficially-png.github.io/malz-pomodoro/">
+<meta property="og:title" content="Focus timer · MALZ OFFICIAL">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://malzofficially-png.github.io/malz-pomodoro/">
+<meta property="og:description" content="Alternate focus sessions with breaks and track your daily totals.">
+<meta property="og:image" content="https://malzofficially-png.github.io/malz-pomodoro/screenshots/desktop.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="./assets/icon.svg">
+<link rel="stylesheet" href="./css/style.css">
+
+<script defer src="./js/ui.js"></script>
+<script defer src="./js/app.js"></script>
+</head>
+<body class="loading" data-app="malz-pomodoro">
+<header>
+ <div class="brand"><img width="38" height="38" src="./assets/icon.svg" alt=""><span>MALZ <b>OFFICIAL</b></span></div>
+ <span class="tag">Web tools &nbsp; / &nbsp; 07</span>
+ <button id="theme" class="icon" aria-label="Use light mode"><span id="sun"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" aria-hidden="true"><path d="M12 7a5 5 0 1 0 .1 0 M12 2v2 M12 20v2 M2 12h2 M20 12h2 M5 5l1.5 1.5 M18 18l1.5 1.5 M5 19l1.5-1.5 M18 6l1.5-1.5"/></svg></span><span id="moon" hidden><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" aria-hidden="true"><path d="M21 14A9 9 0 0 1 10 3a9 9 0 1 0 11 11"/></svg></span></button>
+</header>
+<main>
+ <div class="intro">
+  <img src="./assets/orbit.svg" loading="lazy" width="400" height="160" alt="">
+  <h1>Focus timer</h1><p>Alternate focus sessions with breaks and track your daily totals.</p>
+ </div>
+ <noscript>Enable JavaScript to use this tool.</noscript>
+ <div class="grid session">
+ <section class="stack card clock">
+  <div class="row"><button id="work" aria-pressed="true">Focus</button><button id="break" aria-pressed="false">Break</button></div>
+  <div class="dial"><div><span id="clock" role="timer">25:00</span><small id="state">Ready to focus</small></div></div>
+  <div class="row"><button class="primary" id="toggle">Start</button><button id="reset" class="icon" aria-label="Reset timer"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" aria-hidden="true"><path d="M4 11a8 8 0 1 1 2 7 M4 4v7h7"/></svg></button></div>
+ </section>
+ <aside class="stack">
+  <div class="card stack"><span class="eyebrow">Today</span><div class="big" id="total">0 sessions</div><p id="minutes"></p></div>
+  <div class="card stack"><h2>Session length</h2><div class="grid equal"><label>Focus · min<input id="focusMin" type="number" min="1" max="120" value="25"></label><label>Break · min<input id="breakMin" type="number" min="1" max="60" value="5"></label></div><button id="apply">Apply and reset</button><small>Keep this tab open. Only completed focus sessions count.</small></div>
+ </aside>
+</div>
+</main>
+<footer><span>MALZ OFFICIAL</span><a href="https://github.com/malzofficially-png/malz-pomodoro">Source code <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" aria-hidden="true"><path d="M5 19L19 5 M7 5h12v12"/></svg></a></footer>
+<div role="status" id="notice" aria-live="polite"></div>
+</body>
+</html>
